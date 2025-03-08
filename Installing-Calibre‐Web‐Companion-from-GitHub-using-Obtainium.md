@@ -28,4 +28,4 @@
 10. Now the `Calibre-Web-Companion` is installed!
 <img src="https://github.com/user-attachments/assets/4665702e-51a6-448d-ae4b-289fb9e42c9b" alt="obtainium_step_10" width="32%">
 
-Now Organic Maps will be automatically updated as soon as new official releases are published on GitHub.
+Now Calibre Web Companion will be automatically updated as soon as new releases are published on GitHub.
