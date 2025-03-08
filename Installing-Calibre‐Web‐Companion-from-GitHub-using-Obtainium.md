@@ -4,7 +4,7 @@
 2. Open Obtainium and click on `Add App`:
 <img src="https://github.com/user-attachments/assets/15c6f23a-9b59-4084-8df3-a818943ef38a" alt="obtainium_step_2" width="32%">
 
-3. Type `calibre web companion` in the `App Source URL` field and press `Search`:
+3. Type `calibre web companion` in the `Search` field and press `Search`:
 <img src="https://github.com/user-attachments/assets/70448a0e-5dc9-445d-a5ca-bd6b57fd7b1b" alt="obtainium_step_3" width="32%">
 
 4. Only select `GitHub`as a source:
